@@ -1,0 +1,11 @@
+AZURE_OPENAI_API_KEY=3a536b3d40014a8785da384ee5e3f9d3
+AZURE_OPENAI_ENDPOINT=https://da-cognitive-account-demo.openai.azure.com
+AZURE_CHAT_DEPLOYMENT_NAME=o3-mini
+AZURE_OPENAI_API_VERSION=2024-12-01-preview
+
+
+# Embedding model deployment
+AZURE_EMBEDDING_API_KEY=39b5873bfa0040e48319e563464528e7
+AZURE_EMBEDDING_ENDPOINT=https://da-azurerm-cognitive-account-dev.openai.azure.com
+AZURE_EMBEDDING_DEPLOYMENT_NAME=ava-text-embedding-ada-002
+AZURE_EMBEDDING_API_VERSION=2023-05-15
